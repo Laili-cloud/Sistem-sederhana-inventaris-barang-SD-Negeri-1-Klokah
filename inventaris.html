@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Inventaris Barang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sistem Sederhana Inventaris Barang SD Negeri 1 Klokah</h1>
+
+<label>Kode Barang</label><br>
+<input type="text" id="kode"><br><br>
+
+<label>Nama Barang</label><br>
+<input type="text" id="nama"><br><br>
+
+<label>Jumlah Barang</label><br>
+<input type="number" id="jumlah"><br><br>
+
+<label>Kondisi Barang</label><br>
+<select id="kondisi">
+    <option>Baik</option>
+    <option>Rusak Ringan</option>
+    <option>Rusak Berat</option>
+</select><br><br>
+<label>Lokasi Barang</label>
+<select id="lokasi">
+    <option>Ruang Guru</option>
+    <option>Kelas 1</option>
+    <option>Kelas 2</option>
+    <option>Kelas 3</option>
+    <option>Kelas 4</option>
+    <option>Kelas 5</option>
+    <option>Kelas 6</option>
+    <option>Perpustakaan</option>
+    <option>Gudang</option>
+</select>
+
+<button onclick="tambahBarang()">Simpan</button>
+<button onclick="resetForm()">Reset</button>
+
+<h2>Daftar Inventaris Barang</h2>
+
+<label>cari barang</label>
+<input type="text" id="cari" onkeyup="cariBarang()" placeholder="masukkan nama atau kode barang...">
+
+<table border="1" cellpadding="10" cellspacing="0">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kode</th>
+<th>Nama Barang</th>
+<th>Jumlah</th>
+<th>Kondisi</th>
+<th>Lokasi</th>
+<th>Tanggal</th>
+<th>Aksi</th>
+</tr>
+</thead>
+
+<tbody id="dataBarang">
+
+</tbody>
+
+</table>
+<h3>Total Barang : <span id="totalBarang">0</span></h3>
+
+<button onclick="hapusSemua()">Hapus Semua Data</button>
+<button onclick="cetakData()">Cetak Data</button>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>

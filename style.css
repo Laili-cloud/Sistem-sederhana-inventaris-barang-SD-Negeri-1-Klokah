@@ -1,0 +1,151 @@
+/* ===========================
+   STYLE HALAMAN INVENTARIS
+=========================== */
+
+body{
+    font-family: Arial, sans-serif;
+    background:#eef3f8;
+    margin:0;
+    padding:30px;
+}
+
+.container{
+    width:850px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#1565c0;
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+h3{
+    color:#1565c0;
+    font-size:30px;
+    margin-top:25px;
+    margin-bottom:15px;
+}
+
+label{
+    font-weight:bold;
+    font-size:16px;
+}
+
+input,
+select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    box-sizing:border-box;
+    font-size:15px;
+}
+
+button{
+    background:#1565c0;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    margin:5px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table,
+th,
+td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#1565c0;
+    color:white;
+    padding:12px;
+    font-size:15px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    font-size:14px;
+}
+
+#totalBarang{
+    margin-top:20px;
+    color:#1565c0;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* ===========================
+   CETAK
+=========================== */
+
+@media print{
+
+body{
+    background:white;
+    padding:0;
+}
+
+.container{
+    width:100%;
+    margin:0;
+    padding:0;
+    box-shadow:none;
+    border:none;
+}
+
+input,
+select,
+button,
+label,
+#cari{
+    display:none !important;
+}
+
+th:last-child,
+td:last-child{
+    display:none;
+}
+
+table{
+    width:100%;
+}
+
+th,
+td{
+    border:1px solid black;
+    padding:8px;
+    text-align:center;
+}
+
+h1{
+    font-size:28px;
+}
+
+h3{
+    font-size:24px;
+}
+
+}

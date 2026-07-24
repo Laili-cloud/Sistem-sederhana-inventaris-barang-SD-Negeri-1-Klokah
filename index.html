@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Inventaris Barang</title>
+    <link rel="stylesheet" href="home.css">
+
+    <script>
+        if (localStorage.getItem("login") !== "true") {
+            window.location.href = "login.html";
+        }
+    </script>
+
+</head>
+<script src="script.js"></script>
+<body>
+
+<div class="home">
+
+    <h1>SISTEM SEDERHANA</h1>
+    <h2>INVENTARIS BARANG</h2>
+    <h3>SD NEGERI 1 KLOKAH</h3>
+
+    <div class="info">
+        Selamat Datang di Sistem Sederhana Inventaris Barang SD Negeri 1 Klokah.
+        <br><br>
+        Sistem ini dibuat untuk membantu proses pendataan inventaris barang agar
+        lebih mudah, cepat, dan tertata dengan baik.
+    </div>
+
+    <a href="Inventaris.html">
+        <button>Masuk ke Sistem</button>
+    </a>
+
+    <br><br>
+
+    <button onclick="logout()">Logout</button>
+
+    <div class="footer">
+        © 2026 SD Negeri 1 Klokah
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
